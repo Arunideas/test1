@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Skills with proof resume review</title>
+  <desc id="desc">A World of Interns resume review card comparing keyword-heavy skills with proof-backed skill examples.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3efe7"/>
+      <stop offset="1" stop-color="#e9e3d6"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.05"/>
+      </feComponentTransfer>
+      <feComposite operator="over" in2="SourceGraphic"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <rect width="1200" height="1200" filter="url(#grain)" opacity="0.06"/>
+
+  <g>
+    <rect x="80" y="80" width="46" height="46" rx="10" fill="#0b5cff"/>
+    <text x="103" y="112" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle" font-family="Arial, sans-serif">W</text>
+    <text x="140" y="112" font-size="26" fill="#23303a" font-weight="700" font-family="Arial, sans-serif">World of Interns</text>
+  </g>
+
+  <text x="80" y="235" font-size="54" fill="#23303a" font-weight="800" font-family="Georgia, 'Times New Roman', serif">Skills need proof,</text>
+  <text x="80" y="300" font-size="54" fill="#23303a" font-weight="800" font-family="Georgia, 'Times New Roman', serif">not a longer list.</text>
+  <text x="80" y="350" font-size="28" fill="#5c6773" font-family="Arial, sans-serif">Tuesday Resume Review</text>
+
+  <rect x="80" y="410" width="500" height="520" rx="18" fill="#fbf9f4" stroke="#d7cfbf" stroke-width="3"/>
+  <rect x="620" y="410" width="500" height="520" rx="18" fill="#fbf9f4" stroke="#d7cfbf" stroke-width="3"/>
+
+  <text x="330" y="475" font-size="32" fill="#c0492f" font-weight="800" text-anchor="middle" font-family="Arial, sans-serif">WEAK</text>
+  <text x="870" y="475" font-size="32" fill="#2f7d4f" font-weight="800" text-anchor="middle" font-family="Arial, sans-serif">STRONGER</text>
+
+  <text x="120" y="560" font-size="32" fill="#23303a" font-family="Georgia, 'Times New Roman', serif">Python, SQL, Excel,</text>
+  <text x="120" y="610" font-size="32" fill="#23303a" font-family="Georgia, 'Times New Roman', serif">Power BI, HTML, CSS,</text>
+  <text x="120" y="660" font-size="32" fill="#23303a" font-family="Georgia, 'Times New Roman', serif">JavaScript, Git...</text>
+  <line x1="120" y1="720" x2="540" y2="720" stroke="#d7cfbf" stroke-width="3"/>
+  <text x="120" y="780" font-size="28" fill="#5c6773" font-family="Arial, sans-serif">A list tells them names.</text>
+  <text x="120" y="825" font-size="28" fill="#5c6773" font-family="Arial, sans-serif">It does not show use.</text>
+
+  <g>
+    <circle cx="665" cy="555" r="18" fill="#0b5cff"/>
+    <text x="700" y="565" font-size="28" fill="#23303a" font-weight="700" font-family="Georgia, 'Times New Roman', serif">Python + SQL</text>
+    <text x="700" y="610" font-size="25" fill="#5c6773" font-family="Arial, sans-serif">Cleaned placement data</text>
+    <text x="700" y="645" font-size="25" fill="#5c6773" font-family="Arial, sans-serif">for 120 students.</text>
+  </g>
+  <g>
+    <circle cx="665" cy="725" r="18" fill="#0b5cff"/>
+    <text x="700" y="735" font-size="28" fill="#23303a" font-weight="700" font-family="Georgia, 'Times New Roman', serif">Excel</text>
+    <text x="700" y="780" font-size="25" fill="#5c6773" font-family="Arial, sans-serif">Built a follow-up tracker</text>
+    <text x="700" y="815" font-size="25" fill="#5c6773" font-family="Arial, sans-serif">for a college event.</text>
+  </g>
+
+  <rect x="80" y="990" width="1040" height="72" rx="16" fill="#23303a"/>
+  <text x="600" y="1037" font-size="30" fill="#ffffff" font-weight="700" text-anchor="middle" font-family="Arial, sans-serif">Ask: where have I actually used this skill?</text>
+  <text x="600" y="1130" font-size="22" fill="#5c6773" text-anchor="middle" font-family="Arial, sans-serif">worldofinterns.in  ·  practical, not promotional</text>
+</svg>
