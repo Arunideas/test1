@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Make your work visible</title>
+  <desc id="desc">A World of Interns checklist card showing the five parts of an internship evidence log: Task, Proof, Decision, Learning, and Next.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3efe7"/>
+      <stop offset="1" stop-color="#e9e3d6"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.05"/>
+      </feComponentTransfer>
+      <feComposite operator="over" in2="SourceGraphic"/>
+    </filter>
+    <style>
+      .sans { font-family: Arial, Helvetica, sans-serif; }
+      .serif { font-family: Georgia, "Times New Roman", serif; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <rect width="1200" height="1200" filter="url(#grain)" opacity="0.06"/>
+
+  <g>
+    <rect x="80" y="80" width="46" height="46" rx="10" fill="#0b5cff"/>
+    <text x="103" y="112" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle" class="sans">W</text>
+    <text x="140" y="112" font-size="26" fill="#23303a" font-weight="700" class="sans">World of Interns</text>
+  </g>
+
+  <text x="80" y="255" font-size="58" fill="#23303a" font-weight="800" class="serif">Make your</text>
+  <text x="80" y="325" font-size="58" fill="#23303a" font-weight="800" class="serif">work visible</text>
+  <text x="80" y="382" font-size="28" fill="#5c6773" class="sans">A 10-minute evidence log for interns</text>
+
+  <rect x="80" y="455" width="1040" height="500" rx="24" fill="#fbf9f4" stroke="#d7cfbf" stroke-width="3"/>
+
+  <g class="sans" font-size="34" fill="#23303a">
+    <g>
+      <rect x="130" y="515" width="44" height="44" rx="8" fill="none" stroke="#23303a" stroke-width="4"/>
+      <path d="M140 537 l12 14 l25 -31" fill="none" stroke="#2f7d4f" stroke-width="6" stroke-linecap="round"/>
+      <text x="205" y="548" font-weight="700">Task</text>
+      <text x="360" y="548" fill="#5c6773">what you worked on</text>
+    </g>
+    <g>
+      <rect x="130" y="600" width="44" height="44" rx="8" fill="none" stroke="#23303a" stroke-width="4"/>
+      <path d="M140 622 l12 14 l25 -31" fill="none" stroke="#2f7d4f" stroke-width="6" stroke-linecap="round"/>
+      <text x="205" y="633" font-weight="700">Proof</text>
+      <text x="360" y="633" fill="#5c6773">link, screenshot, ticket, commit</text>
+    </g>
+    <g>
+      <rect x="130" y="685" width="44" height="44" rx="8" fill="none" stroke="#23303a" stroke-width="4"/>
+      <path d="M140 707 l12 14 l25 -31" fill="none" stroke="#2f7d4f" stroke-width="6" stroke-linecap="round"/>
+      <text x="205" y="718" font-weight="700">Decision</text>
+      <text x="430" y="718" fill="#5c6773">what changed because of it</text>
+    </g>
+    <g>
+      <rect x="130" y="770" width="44" height="44" rx="8" fill="none" stroke="#23303a" stroke-width="4"/>
+      <path d="M140 792 l12 14 l25 -31" fill="none" stroke="#2f7d4f" stroke-width="6" stroke-linecap="round"/>
+      <text x="205" y="803" font-weight="700">Learning</text>
+      <text x="455" y="803" fill="#5c6773">one skill or pattern noticed</text>
+    </g>
+    <g>
+      <rect x="130" y="855" width="44" height="44" rx="8" fill="none" stroke="#23303a" stroke-width="4"/>
+      <path d="M140 877 l12 14 l25 -31" fill="none" stroke="#2f7d4f" stroke-width="6" stroke-linecap="round"/>
+      <text x="205" y="888" font-weight="700">Next</text>
+      <text x="360" y="888" fill="#5c6773">the follow-up you will take</text>
+    </g>
+  </g>
+
+  <text x="80" y="1035" font-size="34" fill="#23303a" font-weight="700" class="serif">Not bragging. Work hygiene.</text>
+  <text x="600" y="1130" font-size="22" fill="#5c6773" text-anchor="middle" class="sans">worldofinterns.in  -  practical, not promotional</text>
+</svg>
