@@ -79,6 +79,9 @@ Auto-publish content to LinkedIn.
   full per-job log; manual retry/cancel/approve actions too.
 - **Auto-schedule the calendar** — one click turns every approved/generated calendar post into a
   scheduled LinkedIn job at a chosen time of day.
+- **Image attachments** — when a generated post has an image, the publisher normalizes the stored
+  SVG/data URI/remote image to PNG, uploads it as LinkedIn feed media, and publishes the post with
+  `shareMediaCategory: IMAGE`.
 - **Real or simulated** — set `LINKEDIN_ACCESS_TOKEN` + `LINKEDIN_AUTHOR_URN` to post for real via
   the LinkedIn UGC Posts API; otherwise the entire flow runs in safe simulation mode (jobs progress
   end-to-end with a simulated post URL). Publishing a post also marks its topic and calendar entry
