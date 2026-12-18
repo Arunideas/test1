@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Data literacy without fear of maths</title>
+  <desc id="desc">A World of Interns checklist card explaining four beginner-friendly data literacy questions: source, change, average, and decision.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3efe7"/>
+      <stop offset="1" stop-color="#e9e3d6"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.05"/>
+      </feComponentTransfer>
+      <feComposite operator="over" in2="SourceGraphic"/>
+    </filter>
+    <style>
+      .sans { font-family: Arial, Helvetica, sans-serif; }
+      .serif { font-family: Georgia, "Times New Roman", serif; }
+    </style>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <rect width="1200" height="1200" filter="url(#grain)" opacity="0.06"/>
+
+  <rect x="80" y="80" width="46" height="46" rx="10" fill="#0b5cff"/>
+  <text x="103" y="112" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle" class="sans">W</text>
+  <text x="140" y="112" font-size="26" fill="#23303a" font-weight="700" class="sans">World of Interns</text>
+
+  <text x="80" y="250" font-size="38" fill="#5c6773" font-weight="700" class="sans">FRIDAY FUTURE SKILL</text>
+  <text x="80" y="330" font-size="74" fill="#23303a" font-weight="800" class="serif">Data literacy</text>
+  <text x="80" y="410" font-size="74" fill="#23303a" font-weight="800" class="serif">starts before</text>
+  <text x="80" y="490" font-size="74" fill="#0b5cff" font-weight="800" class="serif">formulas.</text>
+
+  <rect x="80" y="580" width="1040" height="390" rx="28" fill="#fbf9f4" stroke="#d7cfbf" stroke-width="3"/>
+  <text x="130" y="650" font-size="32" fill="#5c6773" font-weight="700" class="sans">Ask four questions first:</text>
+
+  <circle cx="152" cy="725" r="22" fill="#0b5cff"/>
+  <text x="152" y="736" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle" class="sans">1</text>
+  <text x="198" y="736" font-size="38" fill="#23303a" class="serif">Where did this number come from?</text>
+
+  <circle cx="152" cy="795" r="22" fill="#0b5cff"/>
+  <text x="152" y="806" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle" class="sans">2</text>
+  <text x="198" y="806" font-size="38" fill="#23303a" class="serif">What changed compared with last week?</text>
+
+  <circle cx="152" cy="865" r="22" fill="#0b5cff"/>
+  <text x="152" y="876" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle" class="sans">3</text>
+  <text x="198" y="876" font-size="38" fill="#23303a" class="serif">Which group is hidden inside the average?</text>
+
+  <circle cx="152" cy="935" r="22" fill="#0b5cff"/>
+  <text x="152" y="946" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle" class="sans">4</text>
+  <text x="198" y="946" font-size="38" fill="#23303a" class="serif">What decision would this number change?</text>
+
+  <line x1="790" y1="205" x2="1048" y2="205" stroke="#d7cfbf" stroke-width="5" stroke-linecap="round"/>
+  <line x1="790" y1="250" x2="990" y2="250" stroke="#d7cfbf" stroke-width="5" stroke-linecap="round"/>
+  <line x1="790" y1="295" x2="1080" y2="295" stroke="#d7cfbf" stroke-width="5" stroke-linecap="round"/>
+  <path d="M805 430 C880 345 955 520 1065 375" fill="none" stroke="#2f7d4f" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="805" cy="430" r="10" fill="#2f7d4f"/>
+  <circle cx="905" cy="402" r="10" fill="#2f7d4f"/>
+  <circle cx="980" cy="460" r="10" fill="#2f7d4f"/>
+  <circle cx="1065" cy="375" r="10" fill="#2f7d4f"/>
+
+  <text x="600" y="1130" font-size="22" fill="#5c6773" text-anchor="middle" class="sans">worldofinterns.in - practical, not promotional</text>
+</svg>
