@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-labelledby="title desc">
+  <title id="title">AI as a second draft</title>
+  <desc id="desc">A World of Interns timeline card explaining how students can build AI review judgment over four weeks.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3efe7"/>
+      <stop offset="1" stop-color="#e9e3d6"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.05"/>
+      </feComponentTransfer>
+      <feComposite operator="over" in2="SourceGraphic"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <rect width="1200" height="1200" filter="url(#grain)" opacity="0.06"/>
+
+  <g>
+    <rect x="80" y="80" width="46" height="46" rx="10" fill="#0b5cff"/>
+    <text x="103" y="112" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle" font-family="Arial, sans-serif">W</text>
+    <text x="140" y="112" font-size="26" fill="#23303a" font-weight="700" font-family="Arial, sans-serif">World of Interns</text>
+  </g>
+
+  <text x="80" y="245" font-size="34" fill="#5c6773" font-weight="700" font-family="Arial, sans-serif">Friday Future Skill</text>
+  <text x="80" y="325" font-size="66" fill="#23303a" font-weight="800" font-family="Georgia, 'Times New Roman', serif">Use AI as a</text>
+  <text x="80" y="405" font-size="66" fill="#23303a" font-weight="800" font-family="Georgia, 'Times New Roman', serif">second draft</text>
+  <rect x="80" y="440" width="350" height="8" rx="4" fill="#0b5cff"/>
+  <text x="80" y="515" font-size="34" fill="#23303a" font-family="Georgia, 'Times New Roman', serif">not as the final brain.</text>
+
+  <line x1="132" y1="640" x2="132" y2="970" stroke="#d7cfbf" stroke-width="5"/>
+
+  <g>
+    <circle cx="132" cy="640" r="20" fill="#0b5cff"/>
+    <text x="180" y="630" font-size="30" fill="#0b5cff" font-weight="700" font-family="Arial, sans-serif">Week 1</text>
+    <text x="180" y="674" font-size="31" fill="#23303a" font-family="Georgia, 'Times New Roman', serif">Ask AI to explain one topic.</text>
+    <text x="180" y="714" font-size="31" fill="#23303a" font-family="Georgia, 'Times New Roman', serif">Verify it from a trusted source.</text>
+  </g>
+
+  <g>
+    <circle cx="132" cy="760" r="20" fill="#0b5cff"/>
+    <text x="180" y="750" font-size="30" fill="#0b5cff" font-weight="700" font-family="Arial, sans-serif">Week 2</text>
+    <text x="180" y="794" font-size="31" fill="#23303a" font-family="Georgia, 'Times New Roman', serif">Let it review your README.</text>
+    <text x="180" y="834" font-size="31" fill="#23303a" font-family="Georgia, 'Times New Roman', serif">Accept only what you understand.</text>
+  </g>
+
+  <g>
+    <circle cx="132" cy="880" r="20" fill="#0b5cff"/>
+    <text x="180" y="870" font-size="30" fill="#0b5cff" font-weight="700" font-family="Arial, sans-serif">Week 3</text>
+    <text x="180" y="914" font-size="31" fill="#23303a" font-family="Georgia, 'Times New Roman', serif">Practice interview answers with it.</text>
+    <text x="180" y="954" font-size="31" fill="#23303a" font-family="Georgia, 'Times New Roman', serif">Rewrite without looking.</text>
+  </g>
+
+  <g>
+    <circle cx="132" cy="1000" r="20" fill="#0b5cff"/>
+    <text x="180" y="990" font-size="30" fill="#0b5cff" font-weight="700" font-family="Arial, sans-serif">Week 4</text>
+    <text x="180" y="1034" font-size="31" fill="#23303a" font-family="Georgia, 'Times New Roman', serif">Track the mistakes it made.</text>
+    <text x="180" y="1074" font-size="31" fill="#23303a" font-family="Georgia, 'Times New Roman', serif">Write how you caught them.</text>
+  </g>
+
+  <text x="600" y="1130" font-size="22" fill="#5c6773" text-anchor="middle" font-family="Arial, sans-serif">worldofinterns.in  -  practical, not promotional</text>
+</svg>
