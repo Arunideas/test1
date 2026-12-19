@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-labelledby="title desc">
+  <title id="title">First-week question checklist</title>
+  <desc id="desc">A World of Interns checklist card showing three first-week question prompts for interns: What should I try first, Where is a good example, and Who should I update.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3efe7"/>
+      <stop offset="1" stop-color="#e8dfcf"/>
+    </linearGradient>
+    <filter id="paperNoise">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.05"/>
+      </feComponentTransfer>
+    </filter>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#6b5d4d" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <rect width="1200" height="1200" filter="url(#paperNoise)" opacity="0.35"/>
+
+  <g>
+    <rect x="80" y="80" width="46" height="46" rx="10" fill="#0b5cff"/>
+    <text x="103" y="112" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle" font-family="Arial, sans-serif">W</text>
+    <text x="140" y="112" font-size="26" fill="#23303a" font-weight="700" font-family="Arial, sans-serif">World of Interns</text>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <rect x="90" y="205" width="1020" height="820" rx="28" fill="#fbf9f4" stroke="#d7cfbf" stroke-width="3"/>
+    <path d="M126 340 H1074" stroke="#e2d8c7" stroke-width="3"/>
+    <path d="M126 520 H1074" stroke="#eee7da" stroke-width="2"/>
+    <path d="M126 700 H1074" stroke="#eee7da" stroke-width="2"/>
+    <path d="M126 880 H1074" stroke="#eee7da" stroke-width="2"/>
+  </g>
+
+  <text x="126" y="278" font-size="52" fill="#23303a" font-weight="800" font-family="Arial, sans-serif">Ask better first-week questions</text>
+  <text x="126" y="374" font-size="30" fill="#5c6773" font-family="Georgia, 'Times New Roman', serif">Show what you understood, what you tried, and where you are stuck.</text>
+
+  <g>
+    <circle cx="166" cy="464" r="36" fill="#eef3ff" stroke="#c9d8ff" stroke-width="3"/>
+    <text x="166" y="477" font-size="36" fill="#0b4ad1" font-weight="800" text-anchor="middle" font-family="Arial, sans-serif">1</text>
+    <text x="230" y="456" font-size="38" fill="#23303a" font-weight="700" font-family="Arial, sans-serif">What should I try first?</text>
+    <text x="230" y="502" font-size="28" fill="#5c6773" font-family="Georgia, 'Times New Roman', serif">Start with effort before asking for the answer.</text>
+  </g>
+
+  <g>
+    <circle cx="166" cy="644" r="36" fill="#eef3ff" stroke="#c9d8ff" stroke-width="3"/>
+    <text x="166" y="657" font-size="36" fill="#0b4ad1" font-weight="800" text-anchor="middle" font-family="Arial, sans-serif">2</text>
+    <text x="230" y="636" font-size="38" fill="#23303a" font-weight="700" font-family="Arial, sans-serif">Where is a good example?</text>
+    <text x="230" y="682" font-size="28" fill="#5c6773" font-family="Georgia, 'Times New Roman', serif">Examples teach team standards faster than guesses.</text>
+  </g>
+
+  <g>
+    <circle cx="166" cy="824" r="36" fill="#eef3ff" stroke="#c9d8ff" stroke-width="3"/>
+    <text x="166" y="837" font-size="36" fill="#0b4ad1" font-weight="800" text-anchor="middle" font-family="Arial, sans-serif">3</text>
+    <text x="230" y="816" font-size="38" fill="#23303a" font-weight="700" font-family="Arial, sans-serif">Who should I update?</text>
+    <text x="230" y="862" font-size="28" fill="#5c6773" font-family="Georgia, 'Times New Roman', serif">Close the loop so people know the work moved.</text>
+  </g>
+
+  <g>
+    <rect x="140" y="925" width="920" height="74" rx="16" fill="#f0f7f2" stroke="#c9dfcf" stroke-width="2"/>
+    <text x="600" y="972" font-size="28" fill="#2f7d4f" font-weight="700" text-anchor="middle" font-family="Arial, sans-serif">You do not need to know everything. Be easy to guide.</text>
+  </g>
+
+  <text x="600" y="1130" font-size="22" fill="#5c6773" text-anchor="middle" font-family="Arial, sans-serif">worldofinterns.in  ·  practical, not promotional</text>
+</svg>
