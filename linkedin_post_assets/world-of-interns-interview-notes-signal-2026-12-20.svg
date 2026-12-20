@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Interview notes</title>
+  <desc id="desc">A World of Interns checklist card titled Interview notes with four checked items: Question asked, Gap noticed, Proof to send, and Follow-up date.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3efe7"/>
+      <stop offset="1" stop-color="#e9e3d6"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.05"/>
+      </feComponentTransfer>
+      <feComposite operator="over" in2="SourceGraphic"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <rect width="1200" height="1200" filter="url(#grain)" opacity="0.06"/>
+
+  <g>
+    <rect x="80" y="80" width="46" height="46" rx="10" fill="#0b5cff"/>
+    <text x="103" y="112" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle" font-family="Arial, sans-serif">W</text>
+    <text x="140" y="112" font-size="26" fill="#23303a" font-weight="700" font-family="Arial, sans-serif">World of Interns</text>
+  </g>
+
+  <text x="80" y="265" font-size="60" fill="#23303a" font-weight="800" font-family="Arial, sans-serif">Interview notes</text>
+  <text x="80" y="325" font-size="34" fill="#5c6773" font-family="Georgia, 'Times New Roman', serif">The signal after the call</text>
+
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="42" fill="#23303a">
+    <rect x="82" y="420" width="46" height="46" rx="8" fill="none" stroke="#23303a" stroke-width="4"/>
+    <path d="M92 397 l13 15 l27 -34" transform="translate(0 42)" fill="none" stroke="#2f7d4f" stroke-width="7" stroke-linecap="round"/>
+    <text x="155" y="454">Question asked</text>
+
+    <rect x="82" y="570" width="46" height="46" rx="8" fill="none" stroke="#23303a" stroke-width="4"/>
+    <path d="M92 547 l13 15 l27 -34" transform="translate(0 42)" fill="none" stroke="#2f7d4f" stroke-width="7" stroke-linecap="round"/>
+    <text x="155" y="604">Gap noticed</text>
+
+    <rect x="82" y="720" width="46" height="46" rx="8" fill="none" stroke="#23303a" stroke-width="4"/>
+    <path d="M92 697 l13 15 l27 -34" transform="translate(0 42)" fill="none" stroke="#2f7d4f" stroke-width="7" stroke-linecap="round"/>
+    <text x="155" y="754">Proof to send</text>
+
+    <rect x="82" y="870" width="46" height="46" rx="8" fill="none" stroke="#23303a" stroke-width="4"/>
+    <path d="M92 847 l13 15 l27 -34" transform="translate(0 42)" fill="none" stroke="#2f7d4f" stroke-width="7" stroke-linecap="round"/>
+    <text x="155" y="904">Follow-up date</text>
+  </g>
+
+  <text x="600" y="1130" font-size="22" fill="#5c6773" text-anchor="middle" font-family="Arial, sans-serif">worldofinterns.in - practical, not promotional</text>
+</svg>
