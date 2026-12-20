@@ -1,11 +1,12 @@
 import { newId, readDb, updateDb } from "../db";
 import type {
+  GeneratedImage,
   PublishJob,
   PublishLogLine,
   PublishMode,
   PublishStatus,
 } from "../types";
-import { linkedInStatus, publishToLinkedIn } from "./linkedin";
+import { linkedInStatus, publishToLinkedIn, type PublishImagePayload } from "./linkedin";
 
 const TICK_MS = 10000;
 const BASE_BACKOFF_MS = 4000;
@@ -157,6 +158,14 @@ function isDue(job: PublishJob, t: number): boolean {
 
 let processing = false;
 
+function toPublishImage(image: GeneratedImage | null | undefined): PublishImagePayload | null {
+  if (!image) return null;
+  return {
+    svg: image.svg,
+    altText: image.altText,
+  };
+}
+
 export async function processDueJobs(): Promise<{ processed: number }> {
   if (processing) return { processed: 0 };
   processing = true;
@@ -171,11 +180,24 @@ export async function processDueJobs(): Promise<{ processed: number }> {
         j.updatedAt = iso();
         j.log.push(line(`Publishing attempt ${j.attempts}/${j.maxAttempts}`));
       }
-      return due.map((j) => ({ id: j.id, text: j.text, visibility: j.visibility }));
+      return due.map((j) => {
+        const imageId = j.imageId ?? d.posts.find((p) => p.id === j.postId)?.imageId ?? null;
+        const image = imageId ? d.images.find((i) => i.id === imageId) : null;
+        return {
+          id: j.id,
+          text: j.text,
+          visibility: j.visibility,
+          image: toPublishImage(image),
+        };
+      });
     });
 
     for (const c of claimed) {
-      const result = await publishToLinkedIn({ text: c.text, visibility: c.visibility });
+      const result = await publishToLinkedIn({
+        text: c.text,
+        visibility: c.visibility,
+        image: c.image,
+      });
       await updateDb((d) => {
         const job = d.publishJobs.find((j) => j.id === c.id);
         if (!job) return;
@@ -189,8 +211,8 @@ export async function processDueJobs(): Promise<{ processed: number }> {
           job.log.push(
             line(
               result.simulated
-                ? `Published (simulated): ${job.postUrl}`
-                : `Published: ${job.postUrl}`,
+                ? `Published (simulated${result.imageAttached ? " with image" : ""}): ${job.postUrl}`
+                : `Published${result.imageAttached ? " with image" : ""}: ${job.postUrl}`,
               "success"
             )
           );
