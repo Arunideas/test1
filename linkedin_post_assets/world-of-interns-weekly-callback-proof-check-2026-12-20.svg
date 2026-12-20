@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="A World of Interns checklist card titled Weekly callback check showing four resume proof points: Problem solved, Method used, Small result, and Role match.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3efe7"/>
+      <stop offset="1" stop-color="#e9e3d6"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.05"/>
+      </feComponentTransfer>
+      <feComposite operator="over" in2="SourceGraphic"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <rect width="1200" height="1200" filter="url(#grain)" opacity="0.06"/>
+
+  <rect x="80" y="80" width="46" height="46" rx="10" fill="#0b5cff"/>
+  <text x="103" y="112" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle" font-family="Arial, sans-serif">W</text>
+  <text x="140" y="112" font-size="26" fill="#23303a" font-weight="700" font-family="Arial, sans-serif">World of Interns</text>
+
+  <text x="80" y="265" font-size="34" fill="#5c6773" font-weight="700" font-family="Arial, sans-serif">Sunday employability check</text>
+  <text x="80" y="340" font-size="62" fill="#23303a" font-weight="800" font-family="Georgia, 'Times New Roman', serif">Weekly callback</text>
+  <text x="80" y="412" font-size="62" fill="#23303a" font-weight="800" font-family="Georgia, 'Times New Roman', serif">proof check</text>
+
+  <rect x="80" y="500" width="1040" height="380" rx="28" fill="#fbf9f4" stroke="#d7cfbf" stroke-width="3"/>
+
+  <rect x="130" y="570" width="44" height="44" rx="8" fill="none" stroke="#23303a" stroke-width="4"/>
+  <path d="M140 591 l12 14 l24 -30" fill="none" stroke="#2f7d4f" stroke-width="6" stroke-linecap="round"/>
+  <text x="205" y="606" font-size="42" fill="#23303a" font-weight="700" font-family="Arial, sans-serif">Problem solved</text>
+  <text x="650" y="606" font-size="28" fill="#5c6773" font-family="Arial, sans-serif">What changed because of the work?</text>
+
+  <rect x="130" y="650" width="44" height="44" rx="8" fill="none" stroke="#23303a" stroke-width="4"/>
+  <path d="M140 671 l12 14 l24 -30" fill="none" stroke="#2f7d4f" stroke-width="6" stroke-linecap="round"/>
+  <text x="205" y="686" font-size="42" fill="#23303a" font-weight="700" font-family="Arial, sans-serif">Method used</text>
+  <text x="650" y="686" font-size="28" fill="#5c6773" font-family="Arial, sans-serif">Which tool, process, or decision mattered?</text>
+
+  <rect x="130" y="730" width="44" height="44" rx="8" fill="none" stroke="#23303a" stroke-width="4"/>
+  <path d="M140 751 l12 14 l24 -30" fill="none" stroke="#2f7d4f" stroke-width="6" stroke-linecap="round"/>
+  <text x="205" y="766" font-size="42" fill="#23303a" font-weight="700" font-family="Arial, sans-serif">Small result</text>
+  <text x="650" y="766" font-size="28" fill="#5c6773" font-family="Arial, sans-serif">One outcome is better than a vague claim.</text>
+
+  <rect x="130" y="810" width="44" height="44" rx="8" fill="none" stroke="#23303a" stroke-width="4"/>
+  <path d="M140 831 l12 14 l24 -30" fill="none" stroke="#2f7d4f" stroke-width="6" stroke-linecap="round"/>
+  <text x="205" y="846" font-size="42" fill="#23303a" font-weight="700" font-family="Arial, sans-serif">Role match</text>
+  <text x="650" y="846" font-size="28" fill="#5c6773" font-family="Arial, sans-serif">Connect the proof to this internship.</text>
+
+  <text x="80" y="985" font-size="36" fill="#23303a" font-weight="700" font-family="Georgia, 'Times New Roman', serif">Callbacks need evidence, not bigger claims.</text>
+  <text x="600" y="1130" font-size="22" fill="#5c6773" text-anchor="middle" font-family="Arial, sans-serif">worldofinterns.in  -  practical, not promotional</text>
+</svg>
