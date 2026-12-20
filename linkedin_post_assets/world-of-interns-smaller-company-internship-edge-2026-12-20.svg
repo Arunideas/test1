@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="A World of Interns checklist card titled Smaller company edge with four checked items: Real work, Close feedback, Visible ownership, and Faster learning.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3efe7"/>
+      <stop offset="1" stop-color="#e9e3d6"/>
+    </linearGradient>
+    <filter id="paper">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.045"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <rect width="1200" height="1200" filter="url(#paper)" opacity="0.08"/>
+  <rect x="72" y="70" width="1056" height="1060" rx="34" fill="#fbf9f4" stroke="#d7cfbf" stroke-width="4"/>
+  <g>
+    <rect x="120" y="118" width="50" height="50" rx="12" fill="#0b5cff"/>
+    <text x="145" y="153" font-size="29" fill="#ffffff" font-weight="800" text-anchor="middle" font-family="Arial, sans-serif">W</text>
+    <text x="190" y="152" font-size="30" fill="#23303a" font-weight="800" font-family="Arial, sans-serif">World of Interns</text>
+  </g>
+  <text x="120" y="284" font-size="69" fill="#23303a" font-weight="800" font-family="Georgia, serif">Smaller company</text>
+  <text x="120" y="364" font-size="69" fill="#23303a" font-weight="800" font-family="Georgia, serif">edge</text>
+  <text x="120" y="424" font-size="30" fill="#5c6773" font-weight="500" font-family="Arial, sans-serif">A first internship does not have to be famous.</text>
+
+  <rect x="120" y="473" width="48" height="48" rx="10" fill="#fbf9f4" stroke="#23303a" stroke-width="4"/>
+  <path d="M132 497 l13 15 l29 -36" fill="none" stroke="#2f7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="198" y="511" font-size="44" fill="#23303a" font-weight="700" font-family="Georgia, serif">Real work</text>
+  <line x1="198" y1="543" x2="1010" y2="543" stroke="#d7cfbf" stroke-width="3"/>
+
+  <rect x="120" y="598" width="48" height="48" rx="10" fill="#fbf9f4" stroke="#23303a" stroke-width="4"/>
+  <path d="M132 622 l13 15 l29 -36" fill="none" stroke="#2f7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="198" y="636" font-size="44" fill="#23303a" font-weight="700" font-family="Georgia, serif">Close feedback</text>
+  <line x1="198" y1="668" x2="1010" y2="668" stroke="#d7cfbf" stroke-width="3"/>
+
+  <rect x="120" y="723" width="48" height="48" rx="10" fill="#fbf9f4" stroke="#23303a" stroke-width="4"/>
+  <path d="M132 747 l13 15 l29 -36" fill="none" stroke="#2f7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="198" y="761" font-size="44" fill="#23303a" font-weight="700" font-family="Georgia, serif">Visible ownership</text>
+  <line x1="198" y1="793" x2="1010" y2="793" stroke="#d7cfbf" stroke-width="3"/>
+
+  <rect x="120" y="848" width="48" height="48" rx="10" fill="#fbf9f4" stroke="#23303a" stroke-width="4"/>
+  <path d="M132 872 l13 15 l29 -36" fill="none" stroke="#2f7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="198" y="886" font-size="44" fill="#23303a" font-weight="700" font-family="Georgia, serif">Faster learning</text>
+  <line x1="198" y1="918" x2="1010" y2="918" stroke="#d7cfbf" stroke-width="3"/>
+
+  <rect x="120" y="955" width="960" height="94" rx="18" fill="#eef3ff" stroke="#b9c9ff" stroke-width="2"/>
+  <text x="154" y="1012" font-size="31" fill="#23303a" font-weight="700" font-family="Arial, sans-serif">Sunday check: search by role and learning value.</text>
+  <text x="600" y="1092" font-size="22" fill="#5c6773" text-anchor="middle" font-family="Arial, sans-serif">worldofinterns.in - practical, not promotional</text>
+</svg>
