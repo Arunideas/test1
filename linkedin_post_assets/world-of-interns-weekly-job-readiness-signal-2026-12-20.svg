@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Weekly job-readiness signal</title>
+  <desc id="desc">A World of Interns checklist card about making fresher proof easier to verify.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3efe7"/>
+      <stop offset="1" stop-color="#e7dece"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#8a7d68" flood-opacity="0.18"/>
+    </filter>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#d8cfbf" stroke-width="1" opacity="0.45"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#paper)"/>
+  <rect width="1200" height="1200" fill="url(#grid)" opacity="0.35"/>
+  <rect x="70" y="72" width="1060" height="1056" rx="34" fill="#fbf9f4" filter="url(#shadow)"/>
+  <rect x="70" y="72" width="1060" height="1056" rx="34" fill="none" stroke="#d2c7b5" stroke-width="3"/>
+
+  <g>
+    <rect x="116" y="120" width="54" height="54" rx="12" fill="#0b5cff"/>
+    <text x="143" y="157" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">W</text>
+    <text x="190" y="156" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#23303a">World of Interns</text>
+  </g>
+
+  <text x="116" y="290" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="800" fill="#23303a">Weekly</text>
+  <text x="116" y="370" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="800" fill="#23303a">job-readiness</text>
+  <text x="116" y="450" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="800" fill="#23303a">signal</text>
+  <text x="116" y="515" font-family="Arial, sans-serif" font-size="30" fill="#5c6773">Make proof easy to verify.</text>
+
+  <g font-family="Arial, sans-serif" font-size="40" fill="#23303a">
+    <g>
+      <rect x="124" y="614" width="48" height="48" rx="10" fill="#ffffff" stroke="#23303a" stroke-width="4"/>
+      <path d="M135 638 l12 14 l28 -34" fill="none" stroke="#2f7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="204" y="650" font-weight="700">Proof density</text>
+      <text x="204" y="690" font-size="26" fill="#5c6773">One clear result beats a long skill list.</text>
+    </g>
+    <g>
+      <rect x="124" y="746" width="48" height="48" rx="10" fill="#ffffff" stroke="#23303a" stroke-width="4"/>
+      <path d="M135 770 l12 14 l28 -34" fill="none" stroke="#2f7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="204" y="782" font-weight="700">Skill evidence</text>
+      <text x="204" y="822" font-size="26" fill="#5c6773">Show where the skill was used.</text>
+    </g>
+    <g>
+      <rect x="124" y="878" width="48" height="48" rx="10" fill="#ffffff" stroke="#23303a" stroke-width="4"/>
+      <path d="M135 902 l12 14 l28 -34" fill="none" stroke="#2f7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="204" y="914" font-weight="700">Role match</text>
+      <text x="204" y="954" font-size="26" fill="#5c6773">Connect proof to this week's target role.</text>
+    </g>
+    <g>
+      <rect x="124" y="1010" width="48" height="48" rx="10" fill="#ffffff" stroke="#23303a" stroke-width="4"/>
+      <path d="M135 1034 l12 14 l28 -34" fill="none" stroke="#2f7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="204" y="1046" font-weight="700">Fast verification</text>
+      <text x="204" y="1086" font-size="26" fill="#5c6773">Make the next click obvious.</text>
+    </g>
+  </g>
+
+  <circle cx="958" cy="282" r="118" fill="#0b5cff" opacity="0.12"/>
+  <circle cx="958" cy="282" r="82" fill="#0b5cff" opacity="0.18"/>
+  <path d="M910 284 l34 34 l70 -84" fill="none" stroke="#0b5cff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="958" y="438" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#0b5cff">SUNDAY MARKET CHECK</text>
+</svg>
