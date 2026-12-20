@@ -1,11 +1,12 @@
 import { newId, readDb, updateDb } from "../db";
 import type {
+  GeneratedImage,
   PublishJob,
   PublishLogLine,
   PublishMode,
   PublishStatus,
 } from "../types";
-import { linkedInStatus, publishToLinkedIn } from "./linkedin";
+import { linkedInStatus, publishToLinkedIn, type PublishImage } from "./linkedin";
 
 const TICK_MS = 10000;
 const BASE_BACKOFF_MS = 4000;
@@ -23,6 +24,18 @@ function line(message: string, level: PublishLogLine["level"] = "info"): Publish
 function composeText(body: string, hashtags: string[]): string {
   const tags = hashtags?.length ? "\n\n" + hashtags.join(" ") : "";
   return body + tags;
+}
+
+function imageForPublish(
+  image: GeneratedImage | null | undefined,
+  title?: string
+): PublishImage | null {
+  if (!image) return null;
+  return {
+    data: image.svg,
+    altText: image.altText,
+    title: title ?? "World of Interns",
+  };
 }
 
 export interface SchedulePublishInput {
@@ -171,11 +184,26 @@ export async function processDueJobs(): Promise<{ processed: number }> {
         j.updatedAt = iso();
         j.log.push(line(`Publishing attempt ${j.attempts}/${j.maxAttempts}`));
       }
-      return due.map((j) => ({ id: j.id, text: j.text, visibility: j.visibility }));
+      return due.map((j) => {
+        const post = j.postId ? d.posts.find((p) => p.id === j.postId) : null;
+        const image = j.imageId
+          ? d.images.find((img) => img.id === j.imageId)
+          : null;
+        return {
+          id: j.id,
+          text: j.text,
+          visibility: j.visibility,
+          image: imageForPublish(image, post?.title),
+        };
+      });
     });
 
     for (const c of claimed) {
-      const result = await publishToLinkedIn({ text: c.text, visibility: c.visibility });
+      const result = await publishToLinkedIn({
+        text: c.text,
+        visibility: c.visibility,
+        image: c.image,
+      });
       await updateDb((d) => {
         const job = d.publishJobs.find((j) => j.id === c.id);
         if (!job) return;
@@ -189,8 +217,12 @@ export async function processDueJobs(): Promise<{ processed: number }> {
           job.log.push(
             line(
               result.simulated
-                ? `Published (simulated): ${job.postUrl}`
-                : `Published: ${job.postUrl}`,
+                ? `Published (simulated${
+                    result.imageAttached ? " with image" : ""
+                  }): ${job.postUrl}`
+                : `Published${
+                    result.imageAttached ? " with image" : ""
+                  }: ${job.postUrl}`,
               "success"
             )
           );
