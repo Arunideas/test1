@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Internship offer clarity</title>
+  <desc id="desc">A World of Interns square social card with four checklist items: Role scope, Stipend terms, Mentor access, and Proof next step.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3efe7"/>
+      <stop offset="1" stop-color="#e9e3d6"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.05"/>
+      </feComponentTransfer>
+      <feComposite operator="over" in2="SourceGraphic"/>
+    </filter>
+    <style>
+      .sans { font-family: Arial, Helvetica, sans-serif; }
+      .serif { font-family: Georgia, 'Times New Roman', serif; }
+      .ink { fill: #23303a; }
+      .sub { fill: #5c6773; }
+      .accent { fill: #0b5cff; }
+      .line { stroke: #d7cfbf; }
+      .ok { stroke: #2f7d4f; }
+    </style>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <rect width="1200" height="1200" filter="url(#grain)" opacity="0.06"/>
+
+  <g>
+    <rect x="80" y="80" width="46" height="46" rx="10" fill="#0b5cff"/>
+    <text x="103" y="112" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle" class="sans">W</text>
+    <text x="140" y="112" font-size="26" fill="#23303a" font-weight="700" class="sans">World of Interns</text>
+  </g>
+
+  <text x="80" y="245" font-size="34" fill="#5c6773" font-weight="700" class="sans">Weekly market signal</text>
+  <text x="80" y="335" font-size="64" fill="#23303a" font-weight="800" class="serif">Internship offer</text>
+  <text x="80" y="410" font-size="64" fill="#23303a" font-weight="800" class="serif">clarity</text>
+
+  <rect x="80" y="480" width="1040" height="500" rx="26" fill="#fbf9f4" stroke="#d7cfbf" stroke-width="3"/>
+
+  <g transform="translate(125 560)">
+    <rect x="0" y="-40" width="48" height="48" rx="9" fill="none" stroke="#23303a" stroke-width="4"/>
+    <path d="M10 -17 l13 15 l27 -34" fill="none" stroke="#2f7d4f" stroke-width="6" stroke-linecap="round"/>
+    <text x="80" y="0" font-size="42" fill="#23303a" class="serif">Role scope</text>
+    <text x="80" y="42" font-size="24" fill="#5c6773" class="sans">What work will I actually do?</text>
+  </g>
+
+  <g transform="translate(125 675)">
+    <rect x="0" y="-40" width="48" height="48" rx="9" fill="none" stroke="#23303a" stroke-width="4"/>
+    <path d="M10 -17 l13 15 l27 -34" fill="none" stroke="#2f7d4f" stroke-width="6" stroke-linecap="round"/>
+    <text x="80" y="0" font-size="42" fill="#23303a" class="serif">Stipend terms</text>
+    <text x="80" y="42" font-size="24" fill="#5c6773" class="sans">How and when is it paid?</text>
+  </g>
+
+  <g transform="translate(125 790)">
+    <rect x="0" y="-40" width="48" height="48" rx="9" fill="none" stroke="#23303a" stroke-width="4"/>
+    <path d="M10 -17 l13 15 l27 -34" fill="none" stroke="#2f7d4f" stroke-width="6" stroke-linecap="round"/>
+    <text x="80" y="0" font-size="42" fill="#23303a" class="serif">Mentor access</text>
+    <text x="80" y="42" font-size="24" fill="#5c6773" class="sans">Who will review my work?</text>
+  </g>
+
+  <g transform="translate(125 905)">
+    <rect x="0" y="-40" width="48" height="48" rx="9" fill="none" stroke="#23303a" stroke-width="4"/>
+    <path d="M10 -17 l13 15 l27 -34" fill="none" stroke="#2f7d4f" stroke-width="6" stroke-linecap="round"/>
+    <text x="80" y="0" font-size="42" fill="#23303a" class="serif">Proof next step</text>
+    <text x="80" y="42" font-size="24" fill="#5c6773" class="sans">What can I show at the end?</text>
+  </g>
+
+  <line x1="80" y1="1045" x2="1120" y2="1045" stroke="#d7cfbf" stroke-width="3"/>
+  <text x="600" y="1130" font-size="22" fill="#5c6773" text-anchor="middle" class="sans">worldofinterns.in  -  practical, not promotional</text>
+</svg>
