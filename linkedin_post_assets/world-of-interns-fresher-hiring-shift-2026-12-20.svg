@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Fresher hiring shift</title>
+  <desc id="desc">A World of Interns checklist card with four checked items: Role match, Tool stack, Measured output, and Clear ownership.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3efe7"/>
+      <stop offset="1" stop-color="#e9e3d6"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.045"/>
+      </feComponentTransfer>
+      <feComposite operator="over" in2="SourceGraphic"/>
+    </filter>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#23303a" flood-opacity="0.13"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <rect width="1200" height="1200" filter="url(#grain)" opacity="0.08"/>
+
+  <g>
+    <rect x="80" y="80" width="46" height="46" rx="10" fill="#0b5cff"/>
+    <text x="103" y="112" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle" font-family="Arial, sans-serif">W</text>
+    <text x="140" y="112" font-size="26" fill="#23303a" font-weight="700" font-family="Arial, sans-serif">World of Interns</text>
+  </g>
+
+  <rect x="78" y="198" width="1044" height="822" rx="32" fill="#fbf9f4" stroke="#d7cfbf" stroke-width="3" filter="url(#shadow)"/>
+  <text x="120" y="300" font-size="30" fill="#5c6773" font-weight="700" font-family="Arial, sans-serif" letter-spacing="2">SUNDAY MARKET NOTE</text>
+  <text x="120" y="395" font-size="68" fill="#23303a" font-weight="800" font-family="Georgia, 'Times New Roman', serif">Fresher</text>
+  <text x="120" y="475" font-size="68" fill="#23303a" font-weight="800" font-family="Georgia, 'Times New Roman', serif">hiring shift</text>
+  <text x="120" y="545" font-size="30" fill="#5c6773" font-family="Arial, sans-serif">Proof is beating broad claims.</text>
+
+  <g font-family="Arial, sans-serif" font-size="39" fill="#23303a">
+    <g transform="translate(120 660)">
+      <rect x="0" y="-38" width="46" height="46" rx="9" fill="none" stroke="#23303a" stroke-width="4"/>
+      <path d="M11 -16 l13 14 l25 -32" fill="none" stroke="#2f7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="72" y="0">Role match</text>
+    </g>
+    <g transform="translate(120 770)">
+      <rect x="0" y="-38" width="46" height="46" rx="9" fill="none" stroke="#23303a" stroke-width="4"/>
+      <path d="M11 -16 l13 14 l25 -32" fill="none" stroke="#2f7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="72" y="0">Tool stack</text>
+    </g>
+    <g transform="translate(610 660)">
+      <rect x="0" y="-38" width="46" height="46" rx="9" fill="none" stroke="#23303a" stroke-width="4"/>
+      <path d="M11 -16 l13 14 l25 -32" fill="none" stroke="#2f7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="72" y="0">Measured output</text>
+    </g>
+    <g transform="translate(610 770)">
+      <rect x="0" y="-38" width="46" height="46" rx="9" fill="none" stroke="#23303a" stroke-width="4"/>
+      <path d="M11 -16 l13 14 l25 -32" fill="none" stroke="#2f7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="72" y="0">Clear ownership</text>
+    </g>
+  </g>
+
+  <path d="M120 875 H1080" stroke="#d7cfbf" stroke-width="3"/>
+  <text x="120" y="936" font-size="28" fill="#5c6773" font-family="Arial, sans-serif">The stronger profile has fewer claims and better proof.</text>
+  <text x="600" y="1130" font-size="22" fill="#5c6773" text-anchor="middle" font-family="Arial, sans-serif">worldofinterns.in  -  practical, not promotional</text>
+</svg>
