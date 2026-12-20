@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Assessment readiness gap</title>
+  <desc id="desc">A World of Interns social card with a checklist: Role task, 45-minute proof, Result note, Improvement line.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3efe7"/>
+      <stop offset="1" stop-color="#e9e3d6"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.05"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <rect width="1200" height="1200" filter="url(#grain)" opacity="0.08"/>
+
+  <g>
+    <rect x="80" y="80" width="46" height="46" rx="10" fill="#0b5cff"/>
+    <text x="103" y="112" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle" font-family="Arial, sans-serif">W</text>
+    <text x="140" y="112" font-size="26" fill="#23303a" font-weight="700" font-family="Arial, sans-serif">World of Interns</text>
+  </g>
+
+  <text x="80" y="240" font-size="34" fill="#5c6773" font-weight="700" font-family="Arial, sans-serif">SUNDAY MARKET SIGNAL</text>
+  <text x="80" y="325" font-size="72" fill="#23303a" font-weight="800" font-family="Georgia, 'Times New Roman', serif">Assessment</text>
+  <text x="80" y="405" font-size="72" fill="#23303a" font-weight="800" font-family="Georgia, 'Times New Roman', serif">readiness gap</text>
+
+  <rect x="80" y="485" width="1040" height="420" rx="24" fill="#fbf9f4" stroke="#d7cfbf" stroke-width="3"/>
+
+  <g font-family="Arial, sans-serif" fill="#23303a">
+    <rect x="130" y="545" width="44" height="44" rx="8" fill="none" stroke="#23303a" stroke-width="4"/>
+    <path d="M140 567 l12 14 l25 -31" fill="none" stroke="#2f7d4f" stroke-width="6" stroke-linecap="round"/>
+    <text x="200" y="580" font-size="40" font-weight="700">Role task</text>
+    <text x="200" y="622" font-size="24" fill="#5c6773">One real task hidden in the internship JD.</text>
+
+    <rect x="130" y="645" width="44" height="44" rx="8" fill="none" stroke="#23303a" stroke-width="4"/>
+    <path d="M140 667 l12 14 l25 -31" fill="none" stroke="#2f7d4f" stroke-width="6" stroke-linecap="round"/>
+    <text x="200" y="680" font-size="40" font-weight="700">45-minute proof</text>
+    <text x="200" y="722" font-size="24" fill="#5c6773">Do a small version before the interview.</text>
+
+    <rect x="130" y="745" width="44" height="44" rx="8" fill="none" stroke="#23303a" stroke-width="4"/>
+    <path d="M140 767 l12 14 l25 -31" fill="none" stroke="#2f7d4f" stroke-width="6" stroke-linecap="round"/>
+    <text x="200" y="780" font-size="40" font-weight="700">Result note</text>
+    <text x="200" y="822" font-size="24" fill="#5c6773">Write what changed, even if it was small.</text>
+
+    <rect x="690" y="545" width="44" height="44" rx="8" fill="none" stroke="#23303a" stroke-width="4"/>
+    <path d="M700 567 l12 14 l25 -31" fill="none" stroke="#2f7d4f" stroke-width="6" stroke-linecap="round"/>
+    <text x="760" y="580" font-size="40" font-weight="700">Improvement line</text>
+    <text x="760" y="622" font-size="24" fill="#5c6773">Know what you would fix next.</text>
+  </g>
+
+  <rect x="80" y="970" width="1040" height="3" fill="#d7cfbf"/>
+  <text x="80" y="1035" font-size="34" fill="#23303a" font-weight="700" font-family="Georgia, 'Times New Roman', serif">The market is moving toward proof, not promises.</text>
+  <text x="600" y="1130" font-size="22" fill="#5c6773" text-anchor="middle" font-family="Arial, sans-serif">worldofinterns.in  -  practical, not promotional</text>
+</svg>
