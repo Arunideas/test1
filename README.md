@@ -80,7 +80,8 @@ Auto-publish content to LinkedIn.
 - **Auto-schedule the calendar** — one click turns every approved/generated calendar post into a
   scheduled LinkedIn job at a chosen time of day.
 - **Real or simulated** — set `LINKEDIN_ACCESS_TOKEN` + `LINKEDIN_AUTHOR_URN` to post for real via
-  the LinkedIn UGC Posts API; otherwise the entire flow runs in safe simulation mode (jobs progress
+  the LinkedIn UGC Posts API; generated images are converted to LinkedIn-ready JPEG media and
+  attached to real posts. Otherwise the entire flow runs in safe simulation mode (jobs progress
   end-to-end with a simulated post URL). Publishing a post also marks its topic and calendar entry
   as published.
 
@@ -127,8 +128,9 @@ Brand Style · Prompt Library · Image Templates · Generated Posts / Images / D
   these endpoints return a clear `422` error (`"AI writing is required…"`). There is **no**
   rule-based writing fallback.
 - **Works without a key** — image generation (local SVG renderer; upgrades to OpenAI images when a
-  key is set), the 90-day planner and duplicate detection, publishing/scheduling (LinkedIn
-  simulation), and community scaffolds (poll options, quiz Q&A, spotlight fill-in templates).
+  key is set), image conversion for LinkedIn attachments, the 90-day planner and duplicate
+  detection, publishing/scheduling (LinkedIn simulation), and community scaffolds (poll options,
+  quiz Q&A, spotlight fill-in templates).
 - **Brand rules & scoring** are always applied to the AI's output (they validate, they don't write).
 
 See `.env.example` for configuration.
