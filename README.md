@@ -83,6 +83,9 @@ Auto-publish content to LinkedIn.
   the LinkedIn UGC Posts API; otherwise the entire flow runs in safe simulation mode (jobs progress
   end-to-end with a simulated post URL). Publishing a post also marks its topic and calendar entry
   as published.
+- **Image posts** — when a generated post has an image, the LinkedIn client converts local SVG,
+  data URI, or remote image data into a LinkedIn-ready JPEG, registers/uploads it as feed media,
+  and publishes the UGC post with `shareMediaCategory: IMAGE`.
 
 You can publish from the Studio (per-post panel) or manage everything on the Publish page
 (connection status, queue, live-updating log, and per-job actions).
