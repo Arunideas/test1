@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Answer to source</title>
+  <desc id="desc">World of Interns card showing how to check an AI answer with an original reference, a second source, and your own words.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="0.52" stop-color="#0a3470"/>
+      <stop offset="1" stop-color="#0e72c9"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="76%" cy="17%" r="62%">
+      <stop offset="0" stop-color="#bfdbfe" stop-opacity="0.36"/>
+      <stop offset="1" stop-color="#bfdbfe" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="24" stdDeviation="30" flood-color="#020617" flood-opacity="0.34"/>
+    </filter>
+    <pattern id="grid" width="58" height="58" patternUnits="userSpaceOnUse">
+      <path d="M 58 0 L 0 0 0 58" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.08"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <rect width="1200" height="1200" fill="url(#glow)"/>
+  <rect width="1200" height="1200" fill="url(#grid)"/>
+
+  <circle cx="1008" cy="172" r="124" fill="#60a5fa" opacity="0.16"/>
+  <circle cx="1040" cy="190" r="56" fill="#ffffff" opacity="0.12"/>
+  <circle cx="162" cy="1005" r="188" fill="#2563eb" opacity="0.14"/>
+
+  <g transform="translate(84 78)">
+    <rect x="0" y="0" width="1032" height="1044" rx="54" fill="#ffffff" opacity="0.08"/>
+    <rect x="30" y="30" width="972" height="984" rx="44" fill="#f8fafc" filter="url(#shadow)"/>
+
+    <g transform="translate(70 72)">
+      <rect x="0" y="0" width="58" height="58" rx="14" fill="#0b5cff"/>
+      <text x="29" y="39" font-size="31" fill="#ffffff" font-weight="800" text-anchor="middle" font-family="Arial, sans-serif">W</text>
+      <text x="78" y="39" font-size="28" fill="#0f172a" font-weight="800" font-family="Arial, sans-serif">World of Interns</text>
+      <text x="0" y="112" font-size="26" fill="#2563eb" font-weight="700" font-family="Arial, sans-serif">Friday Future Skill</text>
+    </g>
+
+    <g transform="translate(70 238)">
+      <rect x="0" y="0" width="892" height="204" rx="32" fill="#0f172a"/>
+      <text x="446" y="82" font-size="66" fill="#ffffff" font-weight="900" text-anchor="middle" font-family="Arial, sans-serif">Answer -&gt; source</text>
+      <text x="446" y="138" font-size="28" fill="#bfdbfe" font-weight="600" text-anchor="middle" font-family="Arial, sans-serif">Before you use an AI answer, verify where it came from.</text>
+    </g>
+
+    <g transform="translate(70 500)">
+      <rect x="0" y="0" width="418" height="304" rx="28" fill="#eef6ff" stroke="#bfdbfe" stroke-width="3"/>
+      <text x="38" y="60" font-size="31" fill="#0f172a" font-weight="800" font-family="Arial, sans-serif">AI output</text>
+      <rect x="38" y="96" width="342" height="24" rx="12" fill="#93c5fd" opacity="0.8"/>
+      <rect x="38" y="140" width="282" height="22" rx="11" fill="#93c5fd" opacity="0.6"/>
+      <rect x="38" y="184" width="320" height="22" rx="11" fill="#93c5fd" opacity="0.45"/>
+      <text x="38" y="260" font-size="24" fill="#334155" font-family="Arial, sans-serif">Useful first draft, not final proof</text>
+    </g>
+
+    <g transform="translate(543 500)">
+      <rect x="0" y="0" width="419" height="304" rx="28" fill="#ecfdf5" stroke="#86efac" stroke-width="3"/>
+      <text x="38" y="60" font-size="31" fill="#0f172a" font-weight="800" font-family="Arial, sans-serif">Source check</text>
+      <g transform="translate(38 104)">
+        <circle cx="17" cy="17" r="17" fill="#16a34a"/>
+        <path d="M8 17 l7 8 l13 -17" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="52" y="26" font-size="26" fill="#0f172a" font-weight="700" font-family="Arial, sans-serif">Original reference</text>
+      </g>
+      <g transform="translate(38 166)">
+        <circle cx="17" cy="17" r="17" fill="#16a34a"/>
+        <path d="M8 17 l7 8 l13 -17" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="52" y="26" font-size="26" fill="#0f172a" font-weight="700" font-family="Arial, sans-serif">Second source</text>
+      </g>
+      <g transform="translate(38 228)">
+        <circle cx="17" cy="17" r="17" fill="#16a34a"/>
+        <path d="M8 17 l7 8 l13 -17" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="52" y="26" font-size="26" fill="#0f172a" font-weight="700" font-family="Arial, sans-serif">Your own words</text>
+      </g>
+    </g>
+
+    <g transform="translate(462 620)">
+      <circle cx="54" cy="28" r="38" fill="#2563eb"/>
+      <path d="M35 28 H74" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+      <path d="M60 13 L76 28 L60 43" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <g transform="translate(70 870)">
+      <rect x="0" y="0" width="892" height="76" rx="22" fill="#dbeafe"/>
+      <text x="446" y="49" font-size="28" fill="#0f172a" font-weight="800" text-anchor="middle" font-family="Arial, sans-serif">Future skill: judgment before copy-paste</text>
+    </g>
+
+    <text x="516" y="986" font-size="24" fill="#64748b" text-anchor="middle" font-family="Arial, sans-serif">worldofinterns.in  -  practical, not promotional</text>
+  </g>
+</svg>
