@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Work with AI. Do not hide behind it.</title>
+  <desc id="desc">A World of Interns card showing three practical steps for students learning to work alongside AI: ask for options, check the context, and own the decision.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3efe7"/>
+      <stop offset="1" stop-color="#e6dece"/>
+    </linearGradient>
+    <filter id="paperGrain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.05"/>
+      </feComponentTransfer>
+    </filter>
+    <style>
+      .sans { font-family: Arial, Helvetica, sans-serif; }
+      .serif { font-family: Georgia, 'Times New Roman', serif; }
+      .ink { fill: #23303a; }
+      .muted { fill: #5c6773; }
+      .blue { fill: #0b5cff; }
+      .green { fill: #2f7d4f; }
+      .card { fill: #fbf9f4; stroke: #d7cfbf; stroke-width: 3; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <rect width="1200" height="1200" filter="url(#paperGrain)" opacity="0.08"/>
+
+  <g transform="translate(80 78)">
+    <rect width="46" height="46" rx="10" fill="#0b5cff"/>
+    <text x="23" y="34" class="sans" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">W</text>
+    <text x="62" y="34" class="sans ink" font-size="26" font-weight="700">World of Interns</text>
+  </g>
+
+  <text x="80" y="230" class="serif muted" font-size="34" font-weight="700">Friday Future Skill</text>
+  <text x="80" y="310" class="serif ink" font-size="66" font-weight="800">Work with AI.</text>
+  <text x="80" y="386" class="serif ink" font-size="66" font-weight="800">Do not hide behind it.</text>
+
+  <rect x="80" y="465" width="1040" height="420" rx="24" class="card"/>
+
+  <g transform="translate(132 548)">
+    <circle cx="36" cy="18" r="32" fill="#0b5cff"/>
+    <text x="36" y="31" class="sans" font-size="34" font-weight="800" fill="#ffffff" text-anchor="middle">1</text>
+    <text x="100" y="10" class="serif ink" font-size="38" font-weight="700">Ask for options.</text>
+    <text x="100" y="56" class="sans muted" font-size="25">Do not treat the first answer as truth.</text>
+  </g>
+
+  <g transform="translate(132 668)">
+    <circle cx="36" cy="18" r="32" fill="#0b5cff"/>
+    <text x="36" y="31" class="sans" font-size="34" font-weight="800" fill="#ffffff" text-anchor="middle">2</text>
+    <text x="100" y="10" class="serif ink" font-size="38" font-weight="700">Check the context.</text>
+    <text x="100" y="56" class="sans muted" font-size="25">Compare the output with the real task.</text>
+  </g>
+
+  <g transform="translate(132 788)">
+    <circle cx="36" cy="18" r="32" fill="#2f7d4f"/>
+    <text x="36" y="31" class="sans" font-size="34" font-weight="800" fill="#ffffff" text-anchor="middle">3</text>
+    <text x="100" y="10" class="serif ink" font-size="38" font-weight="700">Own the decision.</text>
+    <text x="100" y="56" class="sans muted" font-size="25">Rewrite, verify, and take responsibility.</text>
+  </g>
+
+  <path d="M788 510 C850 470, 958 482, 1013 548 C1070 616, 1038 721, 957 747 C880 772, 786 730, 764 651 C747 591, 756 540, 788 510 Z" fill="#e9eefc" stroke="#cfd8f6" stroke-width="3"/>
+  <path d="M870 570 L963 570 L963 663 L870 663 Z" fill="#fbf9f4" stroke="#5c6773" stroke-width="5"/>
+  <path d="M846 616 L870 616 M963 616 L988 616 M916 546 L916 570 M916 663 L916 688" stroke="#5c6773" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="898" cy="610" r="9" fill="#0b5cff"/>
+  <circle cx="936" cy="610" r="9" fill="#0b5cff"/>
+  <path d="M895 640 C913 655, 939 655, 957 640" stroke="#2f7d4f" stroke-width="6" fill="none" stroke-linecap="round"/>
+
+  <text x="80" y="990" class="serif ink" font-size="40" font-weight="700">Shortcut: "AI wrote it."</text>
+  <text x="80" y="1044" class="serif ink" font-size="40" font-weight="700">Skill: "I checked it, changed it, and chose it."</text>
+
+  <text x="600" y="1130" class="sans muted" font-size="22" text-anchor="middle">worldofinterns.in  -  practical, not promotional</text>
+</svg>
