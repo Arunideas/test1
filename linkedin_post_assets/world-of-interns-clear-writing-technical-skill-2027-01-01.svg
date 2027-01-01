@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Clear writing is a technical skill</title>
+  <desc id="desc">A World of Interns checklist card with four proof points: problem, decision, evidence, result.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3efe7"/>
+      <stop offset="1" stop-color="#e8e0d2"/>
+    </linearGradient>
+    <filter id="paperGrain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.05"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <rect width="1200" height="1200" filter="url(#paperGrain)" opacity="0.08"/>
+
+  <rect x="80" y="78" width="48" height="48" rx="10" fill="#0b5cff"/>
+  <text x="104" y="112" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#ffffff">W</text>
+  <text x="146" y="112" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#23303a">World of Interns</text>
+
+  <rect x="90" y="188" width="1020" height="824" rx="28" fill="#fbf9f4" stroke="#d7cfbf" stroke-width="4"/>
+  <text x="140" y="292" font-family="Georgia, 'Times New Roman', serif" font-size="63" font-weight="800" fill="#23303a">Clear writing is a</text>
+  <text x="140" y="368" font-family="Georgia, 'Times New Roman', serif" font-size="63" font-weight="800" fill="#23303a">technical skill</text>
+  <rect x="142" y="405" width="180" height="8" rx="4" fill="#0b5cff"/>
+
+  <text x="140" y="482" font-family="Arial, sans-serif" font-size="30" fill="#5c6773">Before you add more words, make the proof easier to read.</text>
+
+  <g transform="translate(140 575)">
+    <rect x="0" y="-44" width="50" height="50" rx="10" fill="none" stroke="#23303a" stroke-width="4"/>
+    <path d="M12 -18 l12 14 l25 -32" fill="none" stroke="#2f7d4f" stroke-width="7" stroke-linecap="round"/>
+    <text x="78" y="-5" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#23303a">Problem</text>
+    <text x="330" y="-5" font-family="Arial, sans-serif" font-size="30" fill="#5c6773">What was unclear or broken?</text>
+  </g>
+
+  <g transform="translate(140 705)">
+    <rect x="0" y="-44" width="50" height="50" rx="10" fill="none" stroke="#23303a" stroke-width="4"/>
+    <path d="M12 -18 l12 14 l25 -32" fill="none" stroke="#2f7d4f" stroke-width="7" stroke-linecap="round"/>
+    <text x="78" y="-5" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#23303a">Decision</text>
+    <text x="330" y="-5" font-family="Arial, sans-serif" font-size="30" fill="#5c6773">What did you choose to do?</text>
+  </g>
+
+  <g transform="translate(140 835)">
+    <rect x="0" y="-44" width="50" height="50" rx="10" fill="none" stroke="#23303a" stroke-width="4"/>
+    <path d="M12 -18 l12 14 l25 -32" fill="none" stroke="#2f7d4f" stroke-width="7" stroke-linecap="round"/>
+    <text x="78" y="-5" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#23303a">Evidence</text>
+    <text x="330" y="-5" font-family="Arial, sans-serif" font-size="30" fill="#5c6773">What proves the work happened?</text>
+  </g>
+
+  <g transform="translate(140 965)">
+    <rect x="0" y="-44" width="50" height="50" rx="10" fill="none" stroke="#23303a" stroke-width="4"/>
+    <path d="M12 -18 l12 14 l25 -32" fill="none" stroke="#2f7d4f" stroke-width="7" stroke-linecap="round"/>
+    <text x="78" y="-5" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#23303a">Result</text>
+    <text x="330" y="-5" font-family="Arial, sans-serif" font-size="30" fill="#5c6773">What changed because of it?</text>
+  </g>
+
+  <text x="600" y="1128" font-family="Arial, sans-serif" font-size="23" text-anchor="middle" fill="#5c6773">worldofinterns.in | practical, not promotional</text>
+</svg>
