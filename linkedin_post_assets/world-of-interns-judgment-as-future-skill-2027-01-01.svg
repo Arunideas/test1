@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Judgment is the future skill</title>
+  <desc id="desc">A World of Interns card showing four practical steps for students building judgment with AI: ask for options, check what is true, rewrite in your voice, and explain your choice.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3efe7"/>
+      <stop offset="1" stop-color="#e6dece"/>
+    </linearGradient>
+    <filter id="paperGrain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.05"/>
+      </feComponentTransfer>
+    </filter>
+    <style>
+      .sans { font-family: Arial, Helvetica, sans-serif; }
+      .serif { font-family: Georgia, 'Times New Roman', serif; }
+      .ink { fill: #23303a; }
+      .muted { fill: #5c6773; }
+      .blue { fill: #0b5cff; }
+      .green { fill: #2f7d4f; }
+      .warn { fill: #c0492f; }
+      .card { fill: #fbf9f4; stroke: #d7cfbf; stroke-width: 3; }
+      .line { stroke: #d7cfbf; stroke-width: 4; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <rect width="1200" height="1200" filter="url(#paperGrain)" opacity="0.08"/>
+
+  <g transform="translate(80 78)">
+    <rect width="46" height="46" rx="10" fill="#0b5cff"/>
+    <text x="23" y="34" class="sans" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">W</text>
+    <text x="62" y="34" class="sans ink" font-size="26" font-weight="700">World of Interns</text>
+  </g>
+
+  <text x="80" y="230" class="serif muted" font-size="34" font-weight="700">Friday Future Skill</text>
+  <text x="80" y="310" class="serif ink" font-size="66" font-weight="800">Judgment is</text>
+  <text x="80" y="386" class="serif ink" font-size="66" font-weight="800">the future skill.</text>
+
+  <rect x="80" y="465" width="1040" height="438" rx="24" class="card"/>
+
+  <g transform="translate(132 540)">
+    <circle cx="32" cy="18" r="30" fill="#0b5cff"/>
+    <text x="32" y="30" class="sans" font-size="31" font-weight="800" fill="#ffffff" text-anchor="middle">1</text>
+    <text x="88" y="10" class="serif ink" font-size="35" font-weight="700">Ask for options.</text>
+    <text x="88" y="52" class="sans muted" font-size="24">Do not accept the first answer as final.</text>
+  </g>
+
+  <g transform="translate(132 638)">
+    <circle cx="32" cy="18" r="30" fill="#0b5cff"/>
+    <text x="32" y="30" class="sans" font-size="31" font-weight="800" fill="#ffffff" text-anchor="middle">2</text>
+    <text x="88" y="10" class="serif ink" font-size="35" font-weight="700">Check what is true.</text>
+    <text x="88" y="52" class="sans muted" font-size="24">Separate facts, guesses, and exaggeration.</text>
+  </g>
+
+  <g transform="translate(132 736)">
+    <circle cx="32" cy="18" r="30" fill="#0b5cff"/>
+    <text x="32" y="30" class="sans" font-size="31" font-weight="800" fill="#ffffff" text-anchor="middle">3</text>
+    <text x="88" y="10" class="serif ink" font-size="35" font-weight="700">Rewrite in your voice.</text>
+    <text x="88" y="52" class="sans muted" font-size="24">Keep the useful part, then make it yours.</text>
+  </g>
+
+  <g transform="translate(132 834)">
+    <circle cx="32" cy="18" r="30" fill="#2f7d4f"/>
+    <text x="32" y="30" class="sans" font-size="31" font-weight="800" fill="#ffffff" text-anchor="middle">4</text>
+    <text x="88" y="10" class="serif ink" font-size="35" font-weight="700">Explain your choice.</text>
+    <text x="88" y="52" class="sans muted" font-size="24">Own the reason behind the final answer.</text>
+  </g>
+
+  <g transform="translate(805 520)">
+    <rect x="0" y="0" width="232" height="290" rx="18" fill="#eef2ff" stroke="#cfd8f6" stroke-width="3"/>
+    <rect x="38" y="42" width="156" height="198" rx="12" fill="#fbf9f4" stroke="#5c6773" stroke-width="5"/>
+    <line x1="72" y1="86" x2="160" y2="86" stroke="#5c6773" stroke-width="8" stroke-linecap="round"/>
+    <line x1="72" y1="128" x2="160" y2="128" stroke="#5c6773" stroke-width="8" stroke-linecap="round"/>
+    <line x1="72" y1="170" x2="132" y2="170" stroke="#5c6773" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="72" cy="258" r="22" fill="#0b5cff"/>
+    <path d="M62 258 l8 9 l18 -23" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M196 244 C236 214, 274 208, 306 230" fill="none" stroke="#2f7d4f" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <text x="80" y="995" class="serif ink" font-size="39" font-weight="700">Tools can suggest.</text>
+  <text x="80" y="1049" class="serif ink" font-size="39" font-weight="700">Your judgment makes the decision useful.</text>
+
+  <text x="600" y="1130" class="sans muted" font-size="22" text-anchor="middle">worldofinterns.in  -  practical, not promotional</text>
+</svg>
