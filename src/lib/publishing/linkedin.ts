@@ -29,16 +29,108 @@ export interface PublishResult {
   postUrn?: string;
   error?: string;
   simulated: boolean;
+  imageAttached?: boolean;
 }
 
 export interface PublishPayload {
   text: string;
   visibility: "PUBLIC" | "CONNECTIONS";
+  image?: {
+    data: string;
+    altText?: string;
+  } | null;
 }
 
 function urnToUrl(urn: string): string {
   // urn:li:share:123 or urn:li:ugcPost:123 -> feed permalink
   return `https://www.linkedin.com/feed/update/${encodeURIComponent(urn)}`;
+}
+
+function decodeData(data: string): { buffer: Buffer; contentType: string } {
+  const match = data.match(/^data:([^;,]+)(;base64)?,(.*)$/s);
+  if (!match) {
+    return {
+      buffer: Buffer.from(data, "utf8"),
+      contentType: data.trim().startsWith("<svg") ? "image/svg+xml" : "application/octet-stream",
+    };
+  }
+
+  const [, contentType, base64, payload] = match;
+  return {
+    buffer: base64
+      ? Buffer.from(payload, "base64")
+      : Buffer.from(decodeURIComponent(payload), "utf8"),
+    contentType,
+  };
+}
+
+async function toUploadableImage(data: string): Promise<{ buffer: Buffer; contentType: string }> {
+  const decoded = decodeData(data);
+  if (decoded.contentType === "image/png") return decoded;
+
+  const sharp = (await import("sharp")).default;
+  return {
+    buffer: await sharp(decoded.buffer).png().toBuffer(),
+    contentType: "image/png",
+  };
+}
+
+async function uploadLinkedInImage(
+  image: NonNullable<PublishPayload["image"]>,
+  owner: string
+): Promise<string> {
+  const registerRes = await fetch(`${API_BASE}/assets?action=registerUpload`, {
+    method: "POST",
+    headers: {
+      Authorization: `Bearer ${process.env.LINKEDIN_ACCESS_TOKEN}`,
+      "Content-Type": "application/json",
+      "X-Restli-Protocol-Version": "2.0.0",
+    },
+    body: JSON.stringify({
+      registerUploadRequest: {
+        recipes: ["urn:li:digitalmediaRecipe:feedshare-image"],
+        owner,
+        serviceRelationships: [
+          {
+            relationshipType: "OWNER",
+            identifier: "urn:li:userGeneratedContent",
+          },
+        ],
+      },
+    }),
+  });
+
+  if (!registerRes.ok) {
+    const errText = await registerRes.text().catch(() => "");
+    throw new Error(`LinkedIn image register ${registerRes.status}: ${errText.slice(0, 300)}`);
+  }
+
+  const registered = await registerRes.json();
+  const value = registered?.value;
+  const uploadUrl =
+    value?.uploadMechanism?.["com.linkedin.digitalmedia.uploading.MediaUploadHttpRequest"]
+      ?.uploadUrl;
+  const asset = value?.asset;
+  if (!uploadUrl || !asset) {
+    throw new Error("LinkedIn image register response did not include uploadUrl and asset");
+  }
+
+  const uploadable = await toUploadableImage(image.data);
+  const uploadRes = await fetch(uploadUrl, {
+    method: "PUT",
+    headers: {
+      Authorization: `Bearer ${process.env.LINKEDIN_ACCESS_TOKEN}`,
+      "Content-Type": uploadable.contentType,
+    },
+    body: uploadable.buffer,
+  });
+
+  if (!uploadRes.ok) {
+    const errText = await uploadRes.text().catch(() => "");
+    throw new Error(`LinkedIn image upload ${uploadRes.status}: ${errText.slice(0, 300)}`);
+  }
+
+  return asset;
 }
 
 export async function publishToLinkedIn(
@@ -54,17 +146,35 @@ export async function publishToLinkedIn(
       postUrn: fake,
       postUrl: urnToUrl(fake),
       simulated: true,
+      imageAttached: Boolean(payload.image?.data),
     };
   }
 
   try {
+    const imageAsset = payload.image
+      ? await uploadLinkedInImage(payload.image, status.authorUrn || "")
+      : null;
     const body = {
       author: status.authorUrn,
       lifecycleState: "PUBLISHED",
       specificContent: {
         "com.linkedin.ugc.ShareContent": {
           shareCommentary: { text: payload.text },
-          shareMediaCategory: "NONE",
+          shareMediaCategory: imageAsset ? "IMAGE" : "NONE",
+          ...(imageAsset
+            ? {
+                media: [
+                  {
+                    status: "READY",
+                    description: payload.image?.altText
+                      ? { text: payload.image.altText }
+                      : undefined,
+                    media: imageAsset,
+                    title: { text: "World of Interns" },
+                  },
+                ],
+              }
+            : {}),
         },
       },
       visibility: {
@@ -98,6 +208,7 @@ export async function publishToLinkedIn(
       postUrn: urn,
       postUrl: urn ? urnToUrl(urn) : undefined,
       simulated: false,
+      imageAttached: Boolean(imageAsset),
     };
   } catch (err) {
     return {
